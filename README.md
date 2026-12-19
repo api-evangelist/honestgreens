@@ -1,4 +1,4 @@
-# Honestgreens
+# Honest Greens
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,11 +66,11 @@
 
 Honestgreens is a restaurant and catering brand based in Spain, operating a chain of locations offering chef‑driven real food, specialty coffee and sustainable menu options. The company emphasizes a community‑focused loyalty program, seasonal ingredients, and a digital app for ordering and rewards. Their public website provides menus, restaurant locations, catering services, partnership information, and corporate story, confirming the brand’s identity and online presence.
 
-**Areas:** Company · Restaurant · Catering · RealFood · Spain
+**Areas:** Company · Restaurant · Catering · Real Food · Spain
 
-## Honestgreens on APIs.io
+## Honest Greens on APIs.io
 
-Everything profiled for Honestgreens is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/honestgreens/](https://apis.io/providers/honestgreens/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Honest Greens is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/honestgreens/](https://apis.io/providers/honestgreens/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,32 +80,33 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Honestgreens Domain Security](https://apis.io/security/honestgreens/honestgreens-domain-security/)
+- [Honest Greens Domain Security](https://apis.io/security/honestgreens/honestgreens-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.honestgreens.com/en/)
+- [Support](https://support.honestgreens.com/hc/en-gb)
 - [Blog](https://www.honestgreens.com/en/blog)
-- [Terms of service](https://www.honestgreens.com/en/legal-notice)
+- [Terms of service](https://www.honestgreens.comlegal-notice)
 - [Privacy policy](https://www.honestgreens.com/en/privacy-policy)
 - [GitHub](https://github.com/honestgreens)
 
 ## API Evangelist rating
 
-**Kin Score 10.0** — minimal · rubric 0.27.0 · scored 2026-12-04
+**Kin Score 8.2** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -131,8 +132,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/honestgreens/](https://apis.io/providers/honestgreens/).
 
@@ -140,7 +145,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Honestgreens: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Honest Greens: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
